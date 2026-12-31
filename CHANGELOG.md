@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b45af99] - 2026-12-31 11:59:52 IST
+
+- **Progression**: `0fd14f9` --> `0f621f0` --> `b45af99`
+- **Old Commit Hash**: `0fd14f9` (changelog commit: `0f621f0`)
+- **New Commit Hash**: `b45af99`
+- **Timestamp (IST)**: `2026-12-31 11:59:52 IST`
+- **Commit Message**: `add favourites feature.`
+
+### Progression Summary
+Implemented FavoritesScreen backed by local SharedPreferences storage via StorageService, allowing users to view and remove saved parks, cafes, and trails with an empty-state prompt when no favorites exist.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [0fd14f9] - 2026-12-31 11:56:56 IST
 
 - **Progression**: `56b40bc` --> `b361833` --> `0fd14f9`
