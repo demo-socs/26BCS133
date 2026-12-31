@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [fc3f4de] - 2026-12-31 11:37:22 IST
+
+- **Progression**: `ca76ea1` --> `3fbef56` --> `fc3f4de`
+- **Old Commit Hash**: `ca76ea1` (changelog commit: `3fbef56`)
+- **New Commit Hash**: `fc3f4de`
+- **Timestamp (IST)**: `2026-12-31 11:37:22 IST`
+- **Commit Message**: `add bottom navigation`
+
+### Progression Summary
+Added 5-tab functional bottom navigation in DogParksNearApp (Home, Explore Map, Favorites, Reports, Profile) using NavigationBar and IndexedStack with DogParksTheme light/dark modes. Added ReportsScreen and registered the reports route in AppRoutes.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [ca76ea1] - 2026-12-31 11:35:13 IST
 
 - **Progression**: `80f2b19` --> `4296bb4` --> `ca76ea1`
