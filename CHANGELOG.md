@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [5a7cada] - 2026-12-31 12:11:09 IST
+
+- **Progression**: `d0db1cf` --> `aceb523` --> `5a7cada`
+- **Old Commit Hash**: `d0db1cf` (changelog commit: `aceb523`)
+- **New Commit Hash**: `5a7cada`
+- **Timestamp (IST)**: `2026-12-31 12:11:09 IST`
+- **Commit Message**: `add directions feature.`
+
+### Progression Summary
+Added DirectionsService supporting Google Maps, Apple Maps, and default geo: navigation URIs for parks, cafes, and trails, with graceful fallback when location permissions are unavailable.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [d0db1cf] - 2026-12-31 12:08:08 IST
 
 - **Progression**: `1000b80` --> `028d629` --> `d0db1cf`
