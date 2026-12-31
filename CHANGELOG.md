@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3c572af] - 2026-12-31 11:43:18 IST
+
+- **Progression**: `fc3f4de` --> `e96da62` --> `3c572af`
+- **Old Commit Hash**: `fc3f4de` (changelog commit: `e96da62`)
+- **New Commit Hash**: `3c572af`
+- **Timestamp (IST)**: `2026-12-31 11:43:18 IST`
+- **Commit Message**: `add interactive map`
+
+### Progression Summary
+Built the interactive offline-first ExploreScreen map using InteractiveViewer and CustomPainter, displaying dog-friendly parks, cafes, and trails with category filter chips, selectable markers, place detail card, and graceful location permission handling.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [fc3f4de] - 2026-12-31 11:37:22 IST
 
 - **Progression**: `ca76ea1` --> `3fbef56` --> `fc3f4de`
