@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d0db1cf] - 2026-12-31 12:08:08 IST
+
+- **Progression**: `1000b80` --> `028d629` --> `d0db1cf`
+- **Old Commit Hash**: `1000b80` (changelog commit: `028d629`)
+- **New Commit Hash**: `d0db1cf`
+- **Timestamp (IST)**: `2026-12-31 12:08:08 IST`
+- **Commit Message**: `add live conditions.`
+
+### Progression Summary
+Added LiveConditions model with LiveDataState (loading, available, offline, unavailable) and LiveConditionsSection widget displaying weather, crowding updates, and location status without generating fake live data.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [1000b80] - 2026-12-31 12:05:25 IST
 
 - **Progression**: `d0eb6fc` --> `9e15138` --> `1000b80`
