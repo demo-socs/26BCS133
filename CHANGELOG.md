@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [9df2585] - 2026-12-31 11:46:05 IST
+
+- **Progression**: `d415f70` --> `0262b39` --> `9df2585`
+- **Old Commit Hash**: `d415f70` (changelog commit: `0262b39`)
+- **New Commit Hash**: `9df2585`
+- **Timestamp (IST)**: `2026-12-31 11:46:05 IST`
+- **Commit Message**: `add location filters.`
+
+### Progression Summary
+Added LocationFilters model and FilterBottomSheet widget supporting filters for fenced areas, water access, dog-friendly rules, max distance slider, and categories (Parks, Cafes, Trails) with Apply and Clear actions.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [d415f70] - 2026-12-31 11:44:02 IST
 
 - **Progression**: `3c572af` --> `d82818a` --> `d415f70`
