@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [39a0328] - 2026-12-31 11:48:34 IST
+
+- **Progression**: `9df2585` --> `157fa68` --> `39a0328`
+- **Old Commit Hash**: `9df2585` (changelog commit: `157fa68`)
+- **New Commit Hash**: `39a0328`
+- **Timestamp (IST)**: `2026-12-31 11:48:34 IST`
+- **Commit Message**: `add location details.`
+
+### Progression Summary
+Created PlaceDetailScreen showing a location's photo gallery, name, category, rating, distance, address, opening hours, available facilities, fenced area details, water access, dog rules checklist, and Get Directions action.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [9df2585] - 2026-12-31 11:46:05 IST
 
 - **Progression**: `d415f70` --> `0262b39` --> `9df2585`
