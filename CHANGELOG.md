@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d0eb6fc] - 2026-12-31 12:02:54 IST
+
+- **Progression**: `b45af99` --> `9136826` --> `d0eb6fc`
+- **Old Commit Hash**: `b45af99` (changelog commit: `9136826`)
+- **New Commit Hash**: `d0eb6fc`
+- **Timestamp (IST)**: `2026-12-31 12:02:54 IST`
+- **Commit Message**: `add user photo uploads`
+
+### Progression Summary
+Added UserPhoto model, PhotoUploadService with image format (JPG/JPEG/PNG/WEBP) and 5 MB size validation, and LocationPhotoUploader widget with loading indicators, error handling, and uploaded photo gallery preview.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [b45af99] - 2026-12-31 11:59:52 IST
 
 - **Progression**: `0fd14f9` --> `0f621f0` --> `b45af99`
