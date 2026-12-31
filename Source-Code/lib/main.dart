@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'app.dart';
+import 'dog_parks_app.dart';
 
 void main() {
-  runApp(const RainWaterApp());
+  runApp(const DogParksNearApp());
 }
