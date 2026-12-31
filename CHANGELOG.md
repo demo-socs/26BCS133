@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [cea0e85] - 2026-12-31 11:51:08 IST
+
+- **Progression**: `39a0328` --> `4b275c2` --> `cea0e85`
+- **Old Commit Hash**: `39a0328` (changelog commit: `4b275c2`)
+- **New Commit Hash**: `cea0e85`
+- **Timestamp (IST)**: `2026-12-31 11:51:08 IST`
+- **Commit Message**: `add fencing information.`
+
+### Progression Summary
+Added FencingStatus enum (fenced, partiallyFenced, notFenced, unknown) with safe parsing that defaults unavailable metadata to Unknown instead of guessing, plus the reusable FencingBadge widget.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [39a0328] - 2026-12-31 11:48:34 IST
 
 - **Progression**: `9df2585` --> `157fa68` --> `39a0328`
