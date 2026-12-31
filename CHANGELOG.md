@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [83794a0] - 2026-12-31 12:13:21 IST
+
+- **Progression**: `5a7cada` --> `1c7d494` --> `83794a0`
+- **Old Commit Hash**: `5a7cada` (changelog commit: `1c7d494`)
+- **New Commit Hash**: `83794a0`
+- **Timestamp (IST)**: `2026-12-31 12:13:21 IST`
+- **Commit Message**: `add user profile.`
+
+### Progression Summary
+Built ProfileScreen with editable display name dialog, selectable profile avatar, locally loaded saved locations count from StorageService, and application preferences (kilometers/miles, crowding alerts, and preferred map app).
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [5a7cada] - 2026-12-31 12:11:09 IST
 
 - **Progression**: `d0db1cf` --> `aceb523` --> `5a7cada`
