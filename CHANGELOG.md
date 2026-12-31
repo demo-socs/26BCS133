@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [1000b80] - 2026-12-31 12:05:25 IST
+
+- **Progression**: `d0eb6fc` --> `9e15138` --> `1000b80`
+- **Old Commit Hash**: `d0eb6fc` (changelog commit: `9e15138`)
+- **New Commit Hash**: `1000b80`
+- **Timestamp (IST)**: `2026-12-31 12:05:25 IST`
+- **Commit Message**: `add crowding reports`
+
+### Progression Summary
+Added CrowdingLevel enum and CrowdingReport model, and updated ReportsScreen to let users submit Quiet, Moderately Crowded, or Very Crowded reports with optional notes. Displays recent reports with relative timestamps and clearly labels them as community-submitted information.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [d0eb6fc] - 2026-12-31 12:02:54 IST
 
 - **Progression**: `b45af99` --> `9136826` --> `d0eb6fc`
