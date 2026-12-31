@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3242924] - 2026-12-31 11:28:47 IST
+
+- **Progression**: `274aa8c` --> `598e39c` --> `3242924`
+- **Old Commit Hash**: `274aa8c` (changelog commit: `598e39c`)
+- **New Commit Hash**: `3242924`
+- **Timestamp (IST)**: `2026-12-31 11:28:47 IST`
+- **Commit Message**: `add application theme.`
+
+### Progression Summary
+Added DogParksTheme in lib/theme/dog_parks_theme.dart using a natural green, white, and earthy Material 3 palette (light and dark modes) with consistent spacing, radius tokens, typography, buttons, cards, chips, icons, navigation bar, and input field styling.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [274aa8c] - 2026-12-31 11:25:36 IST
 
 - **Progression**: `8d1929e` --> `272a44d` --> `274aa8c`
