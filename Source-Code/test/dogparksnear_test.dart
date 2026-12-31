@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:dogparksnear/dog_parks_app.dart';
@@ -144,11 +145,27 @@ void main() {
 
     testWidgets('renders all 5 bottom navigation tabs', (tester) async {
       await tester.pumpWidget(const DogParksNearApp());
-      expect(find.text('Home'), findsOneWidget);
-      expect(find.text('Explore Map'), findsOneWidget);
-      expect(find.text('Favorites'), findsOneWidget);
-      expect(find.text('Reports'), findsOneWidget);
-      expect(find.text('Profile'), findsOneWidget);
+      final navBar = find.byType(NavigationBar);
+      expect(
+        find.descendant(of: navBar, matching: find.text('Home')),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(of: navBar, matching: find.text('Explore Map')),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(of: navBar, matching: find.text('Favorites')),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(of: navBar, matching: find.text('Reports')),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(of: navBar, matching: find.text('Profile')),
+        findsOneWidget,
+      );
     });
   });
 }

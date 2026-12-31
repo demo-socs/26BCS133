@@ -234,7 +234,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       gridDelegate:
                           const SliverGridDelegateWithFixedCrossAxisCount(
                         crossAxisCount: 2,
-                        mainAxisExtent: 156,
+                        mainAxisExtent: 230,
                       ),
                       delegate: SliverChildBuilderDelegate(
                         (context, index) {
@@ -291,7 +291,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         horizontal: DogParksSpacing.md,
                       ),
                       itemCount: _cafes.length,
-                      separatorBuilder: (_, __) =>
+                      separatorBuilder: (_, _) =>
                           const SizedBox(width: DogParksSpacing.sm + 4),
                       itemBuilder: (context, index) {
                         final cafe = _cafes[index];

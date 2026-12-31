@@ -135,7 +135,7 @@ class _LocationPhotoUploaderState extends State<LocationPhotoUploader> {
                 child: ListView.separated(
                   scrollDirection: Axis.horizontal,
                   itemCount: photos.length,
-                  separatorBuilder: (_, __) =>
+                  separatorBuilder: (_, _) =>
                       const SizedBox(width: DogParksSpacing.sm),
                   itemBuilder: (context, index) {
                     final photo = photos[index];

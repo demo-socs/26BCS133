@@ -49,7 +49,7 @@ class PlaceDetailScreen extends StatelessWidget {
                 vertical: DogParksSpacing.sm,
               ),
               itemCount: 3,
-              separatorBuilder: (_, __) =>
+              separatorBuilder: (_, _) =>
                   const SizedBox(width: DogParksSpacing.sm + 4),
               itemBuilder: (context, index) {
                 return Container(
