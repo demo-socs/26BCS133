@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b21b65b] - 2026-12-31 12:18:42 IST
+
+- **Progression**: `1df7fe9` --> `ef1cec1` --> `b21b65b`
+- **Old Commit Hash**: `1df7fe9` (changelog commit: `ef1cec1`)
+- **New Commit Hash**: `b21b65b`
+- **Timestamp (IST)**: `2026-12-31 12:18:42 IST`
+- **Commit Message**: `add offline support`
+
+### Progression Summary
+Added OfflineSyncService to read cached locations/favorites and queue pending changes for synchronization when connectivity returns, plus OfflineIndicatorBanner displaying offline status, pending count, and a Sync action.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [1df7fe9] - 2026-12-31 12:16:33 IST
 
 - **Progression**: `83794a0` --> `b1bd6a3` --> `1df7fe9`
