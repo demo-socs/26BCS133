@@ -4,6 +4,22 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0fd14f9] - 2026-12-31 11:56:56 IST
+
+- **Progression**: `56b40bc` --> `b361833` --> `0fd14f9`
+- **Old Commit Hash**: `56b40bc` (changelog commit: `b361833`)
+- **New Commit Hash**: `0fd14f9`
+- **Timestamp (IST)**: `2026-12-31 11:56:56 IST`
+- **Commit Message**: `add dog rules`
+
+### Progression Summary
+Added DogRulesInfo model with RuleVerificationStatus (verified, unverified, unknown) and DogRulesCard widget displaying leash requirements, allowed dog areas, restrictions, and other facilities without presenting unverified rules as confirmed facts.
+
+### Keylogger Report
+A log file exists in setup/keylogger/Windows/logs/ (2026-12-31__11-09-45.log); contents were not read.
+
+---
+
 ## [56b40bc] - 2026-12-31 11:53:56 IST
 
 - **Progression**: `cea0e85` --> `1d06b76` --> `56b40bc`
